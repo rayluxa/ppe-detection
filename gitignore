@@ -1,0 +1,19 @@
+# Model weights
+*.pt
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+
+# Training output
+runs_*/
+runs/
+
+# Archives
+dataset.zip
+
+# Python cache
+__pycache__/
+*.pyc

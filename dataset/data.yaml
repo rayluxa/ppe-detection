@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['glasses', 'gloves', 'helmet']
+
+roboflow:
+  workspace: illias-workspace-btrp6
+  project: ppe_detection-lnivh
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/illias-workspace-btrp6/ppe_detection-lnivh/dataset/1
